@@ -47,15 +47,15 @@ Detailed time spent recently:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 January 2022 - To: 30 December 2026
+From: 04 January 2022 - To: 31 December 2026
 
-Total Time: 377 hrs 40 mins
+Total Time: 379 hrs 10 mins
 
-Java                       124 hrs 33 mins       >>>>>>>>-----------------   32.98 %
-Markdown                   46 hrs 50 mins        >>>----------------------   12.40 %
-Kotlin                     33 hrs 56 mins        >>-----------------------   08.99 %
-JavaScript                 30 hrs 14 mins        >>-----------------------   08.01 %
-Groovy                     24 hrs 15 mins        >>-----------------------   06.42 %
+Java                       124 hrs 49 mins       >>>>>>>>-----------------   32.92 %
+Markdown                   47 hrs 39 mins        >>>----------------------   12.57 %
+Kotlin                     33 hrs 56 mins        >>-----------------------   08.95 %
+JavaScript                 30 hrs 14 mins        >>-----------------------   07.98 %
+Groovy                     24 hrs 28 mins        >>-----------------------   06.45 %
 ```
 
 <!--END_SECTION:waka-->
